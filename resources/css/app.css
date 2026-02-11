@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Styles for the dashboard item */
+#item-dashbaord,
+#item-dashboard {
+	display: inline-block;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	padding: 1rem 1.25rem;
+	border-radius: 0.5rem;
+	text-align: center;
+	color: #0f172a;
+	box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+	transition: transform 0.12s ease, box-shadow 0.12s ease;
+	text-decoration: none;
+}
+#item-dashbaord i,
+#item-dashboard i {
+	font-size: 3rem;
+	margin-bottom: 0.5rem;
+	display: block;
+}
+#item-dashbaord h4,
+#item-dashboard h4 {
+	margin: 0;
+	font-size: 1rem;
+	font-weight: 600;
+}
+#item-dashbaord:hover,
+#item-dashboard:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
